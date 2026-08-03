@@ -1,0 +1,50 @@
+# depslib dependency file v1.0
+1760335658 source:d:\fin_bangla_final_running_c\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<string.h>
+	<math.h>
+	<sys/stat.h>
+	<unistd.h>
+	<errno.h>
+	<sys/types.h>
+	<winsock2.h>
+	<mysql.h>
+
+1476147334 d:\ag_code\ag_code\mysqlheaders\mysqlheaders\mysql.h
+	<sys/types.h>
+	<winsock.h>
+	"mysql_com.h"
+	"mysql_time.h"
+	"mysql_version.h"
+	"typelib.h"
+	"my_list.h"
+	"my_alloc.h"
+
+1476147348 d:\ag_code\ag_code\mysqlheaders\mysqlheaders\mysql_com.h
+
+1476147374 d:\ag_code\ag_code\mysqlheaders\mysqlheaders\mysql_time.h
+
+1476147384 d:\ag_code\ag_code\mysqlheaders\mysqlheaders\mysql_version.h
+	<custom_conf.h>
+
+1476147524 d:\ag_code\ag_code\mysqlheaders\mysqlheaders\typelib.h
+
+1476147570 d:\ag_code\ag_code\mysqlheaders\mysqlheaders\my_list.h
+
+1476147578 d:\ag_code\ag_code\mysqlheaders\mysqlheaders\my_alloc.h
+
+1760335658 source:c:\users\zicombd e&i\desktop\fin_bangla_final_running_c1\fin_bangla_final_running_c\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<string.h>
+	<math.h>
+	<sys/stat.h>
+	<unistd.h>
+	<errno.h>
+	<sys/types.h>
+	<winsock2.h>
+	<mysql.h>
+
